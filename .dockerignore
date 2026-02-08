@@ -1,0 +1,20 @@
+# Exclude Node modules
+node_modules/
+
+# Exclude Logs
+*.log
+
+# Exclude Temporary Files
+*.tmp
+*.temp
+
+# Exclude Build Artifacts
+dist/
+build/
+
+# Exclude Environment Variables
+.env
+
+# Exclude Local Configuration
+.vscode/
+.idea/
